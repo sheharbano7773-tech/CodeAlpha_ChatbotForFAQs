@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What courses or programs do you offer?",
+    "answer": "We offer internships and training modules in Artificial Intelligence, Web Development, Mobile App Development, and Data Science."
+  },
+  {
+    "question": "How long is the internship program?",
+    "answer": "Our standard internship program duration is 4 weeks."
+  },
+  {
+    "question": "Will I get a certificate after completion?",
+    "answer": "Yes, upon successfully completing and submitting the required tasks within the deadline, you will receive a verified completion certificate."
+  },
+  {
+    "question": "How do I submit my completed projects?",
+    "answer": "You must upload your code to GitHub, post a video demo on LinkedIn, and submit the details through the official submission form provided in your WhatsApp group."
+  },
+  {
+    "question": "What are the criteria for receiving a Letter of Recommendation?",
+    "answer": "Letters of Recommendation are awarded based on top performance, clean code architecture, and complete submission of all tasks."
+  }
+]
